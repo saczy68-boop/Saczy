@@ -1,0 +1,6 @@
+{
+  "name": "Iran Internet Lab",
+  "description": "Real-time internet speed, latency, jitter, and network quality testing laboratory for Iran with bilingual Persian/English SEO architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
